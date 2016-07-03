@@ -8,8 +8,7 @@ Auf diesen 43 Bildern befinden sich insgesamt58 Kennzeichen.
 Die Groesse der Bilder in Pixel betraegt bei allen Blder 2560 x 1920px, beziehungsweise
 1920 x 2560px sofern es sich um ein Hochformatbild handelt. Alle Bilder des Testdatensatzes
 wurden durch Gruppenmitglieder erzeugt und bereitgestellt.
-## Sind alle gefundenen Objekte Schilder oder wurden falsche Objekte
-detektiert?
+## Sind alle gefundenen Objekte Schilder oder wurden falsche Objekte detektiert?
 Am Ende des Algorithmus werden gefundenen
 Merkmale die nicht Kennzeichen entsprechen nicht
 als solches identifiziert. Daher ist gewaehrleistet
